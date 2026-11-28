@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Free Space</string>
+    <string name="acc_label">Free Space – limpeza automática</string>
+    <string name="acc_desc">Permite que o Free Space abra a tela de cada app e toque em \"Limpar cache\" por você, e toque em \"Fechar tudo\" na tela de Recentes para liberar RAM. O Free Space nunca toca em \"Limpar dados\" e não lê nem envia nada do que aparece na tela.</string>
+    <string name="widget_label">Free Space – cache total</string>
+</resources>
